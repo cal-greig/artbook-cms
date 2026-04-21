@@ -1,0 +1,37 @@
+# ─── AI training crawlers — blocked ───────────────────
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Claude-Web
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+# OAI-SearchBot is OpenAI's search indexer (separate from training).
+# Uncomment the block below to also block search discoverability in ChatGPT.
+# User-agent: OAI-SearchBot
+# Disallow: /
+
+# ─── Admin area — all crawlers blocked ────────────────
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /uploads/
+
+# ─── Public pages — allowed ───────────────────────────
+User-agent: *
+Allow: /
+Allow: /gallery
+Allow: /about
+Allow: /contact
+Allow: /book

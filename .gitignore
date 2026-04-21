@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment — NEVER commit real secrets
+.env
+.env.local
+.env.*.local
+
+# Database — contains real user content, back up separately
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Uploads — originals must never be committed
+# .gitkeep files are kept so empty dirs survive cloning
+uploads/originals/*
+uploads/processed/*
+uploads/temp/*
+!uploads/originals/.gitkeep
+!uploads/processed/.gitkeep
+!uploads/temp/.gitkeep
+
+# Generated images are rebuildable — keep out of git
+# .gitkeep files preserved so dirs exist after clone
+public/generated/thumbnails/*
+public/generated/display/*
+!public/generated/thumbnails/.gitkeep
+!public/generated/display/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
